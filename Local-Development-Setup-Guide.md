@@ -30,4 +30,18 @@ the behavior of the role with
 molecule test
 ```
 
+### Testing with different opearting systems and/or versions
+
+`DOCKER_IMAGE` and `DOCKER_TAG` are defined in the
+`/molecule/default/molecule.yml`. Those environment variables will allow you to
+set the operating system and/or version. For example,
+
+```bash
+DOCKER_IMAGE=centos DOCKER_TAG=7 molecule test
+```
+
+With that, you can easily test CentOS 7 machines. Please check for further
+operating system support on [Docker Hub][hub-docker].
+
 [molecule]: https://molecule.readthedocs.io
+[hub-docker]: https://hub.docker.com/search?q=&type=image&category=os
